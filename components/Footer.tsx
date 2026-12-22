@@ -222,6 +222,14 @@ export default function Footer() {
             >
               {siteConfig.supportedBy.name}
             </a>
+            {' | '}
+            <a
+              href="https://github.com/FreeForCharity/FFC-EX-technologymonastery.org#manage-this-site"
+              rel="noopener"
+              className="underline text-purple-400 hover:text-purple-300 transition-colors"
+            >
+              Manage this site
+            </a>
             {siteConfig.parentOrg && siteConfig.parentOrg.url !== siteConfig.supportedBy.url && (
               <>
                 {' | A project of '}
